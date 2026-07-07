@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: lucid-sunita-0e8b684a1c-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: lucid-sunita-0e8b684a1c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
